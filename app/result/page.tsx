@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
@@ -15,7 +16,7 @@ export default function ResultPage() {
   const router = useRouter();
   const { toast } = useToast();
 
-  const [user, setUser] = useState<{ id: string } | null>(null);
+  const [, setUser] = useState<{ id: string } | null>(null);
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [imageBase64, setImageBase64] = useState<string | null>(null);
   const [settings, setSettings] = useState<GenerationSettings | null>(null);
